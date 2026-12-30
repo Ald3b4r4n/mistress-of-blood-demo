@@ -4,19 +4,19 @@ const el = (t, p = {}, ...f) => { const e = Object.assign(document.createElement
 
 /* ---- os chefes ---- */
 const CHEFES = [
-  ["lobisomem", "Lobisomem da Lua Rubra", "O Uivo que Esvaziou as Ruas", "Cemitério Antigo", "#b99aff", "Abriu a cova de todos e não teve quem abrisse a sua. A fera guardava os mortos porque o homem nunca largou a pá.", "Esquiva Sombria", "Atravessa o golpe, no chão ou no ar, e dá o bote logo depois."],
-  ["bertrand", "Bertrand", "O Faroleiro que Ficou", "Ponte da Torre-Farol", "#ffc26b", "Trancou a torre para ninguém descer pelo cabo e levou a chave para a ponte. O rei fala dentro dele. Às vezes ainda dá para ouvir o homem.", "A chave da torre", "Com ele não há alma para tomar. Só um fogo para manter aceso."],
-  ["malvoris", "Rei Malvóris", "O Rei que não Aceitou a Morte", "Basílica do Coração Velado", "#ff9a58", "Há trezentos anos perdeu Vera Cruz e não desceu da sela. O desespero fez dele um monstro.", "Pulo Duplo", "A promessa que ele não quebrou sustenta os seus pés no ar."],
-  ["guardiao", "Guardião de Brenhal", "O Portão que Respira", "Portões de Brenhal", "#7bf0ae", "Recebeu uma ordem e a cumpriu por trezentos anos. Só um rei podia mandá-lo descansar.", "Queda do Guardião", "O peso da espera dele cai com você, e os mortos agarram quem está em volta."],
-  ["estrige", "A Estrige", "A Viúva das Brasas", "Copa da Floresta da Cinza", "#ffcf8f", "A mata adoeceu, e a caça sumiu: ela aprendeu a beber sangue e esqueceu o próprio canto. Nesta noite o fogo levou tudo, menos o ninho.", "Asas de Pano", "A capa abre e você plana. O ar quente leva para cima."],
-  ["mae_do_poco", "A Mãe do Poço", "A Primeira que Chorou", "Vila de Cinzalta", "#a5d3ff", "Num inverno antigo ela desceu ao poço para buscar água, e ninguém ficou para puxar a corda. Chorou até a água subir.", "Fôlego dos Afogados", "Você anda no fundo da água, e o ar não acaba."],
-  ["gaioleiro", "O Gaioleiro", "O que Nunca Pergunta o Nome", "Viaduto das Gaiolas", "#ffc784", "Trancou tanta gente que um dia trancaram a cabeça dele também, e ninguém guardou a chave.", "A Corrente", "Prende em argola, viga e gancho. Balança, solta e puxa alavanca de longe."],
-  ["capitao", "Capitão da Vigília", "O que Ficou de Guarda", "Ossuário da Vigília", "#c9dcff", "A ordem era ninguém passar, e ninguém a desfez. Guardou a porta morto, com os homens debaixo dos pés.", "Investida do Vigia", "De escudo erguido, nada de frente o para. Parede oca cai."],
-  ["balseiro", "O Balseiro", "O que Ninguém Veio Buscar", "Rio de Brasas", "#8ceed8", "Levava os mortos para a outra margem. Na última viagem o rio pegou fogo. Pôs as moedas nos próprios olhos, e ninguém veio remar.", "Passo do Balseiro", "A brasa segura os seus pés por um instante. Corra."],
-  ["fundidor", "O Fundidor", "O que Perdeu o Rosto", "Rio de Brasas", "#ffb35c", "Fundia os sinos das aldeias. Mandaram que derretesse os elmos com os homens dentro. Ele guardou o rosto de cada um, até não achar mais o seu.", "Lâmina de Brasa", "O golpe carregado acende a espada. Ela abre raiz, teia e espinho."],
-  ["vaelkhor", "Vaelkhor", "O Wendigo da Pira", "Clareira da Pira Negra", "#a9e58a", "Era o cervo que guardava Brenhal. Há dez invernos cravaram um machado nas costas dele. Nesta noite acenderam o fogo em volta.", "A Seiva", "Raiz morta cresce de novo e vira caminho."],
-  ["carrasco", "O Carrasco", "O que Cumpriu Todas", "Subida à Capela", "#d3bcff", "A ordem chegou de manhã, e ele cravou o machado no guardião da mata. Dali em diante cumpriu todas, e não dormiu mais.", "Misericórdia", "Inimigo quase morto larga a luta. Um golpe o liberta e devolve vida."],
-  ["morvath", "Morvath", "O Prelado das Cinzas", "Capela de Santa Cinza", "#ffdf9e", "Viu os seus homens morrerem na mata, um por um, e bebeu do cálice para não ver mais nada. Traiu a Vigília e acendeu a Pira.", "Corpo de Cinza", "O corpo se desfaz, passa pela grade e se refaz do outro lado."],
+  ["lobisomem", "Lobisomem da Lua Rubra", "O Uivo que Esvaziou as Ruas", "Cemitério Antigo", "#b99aff", "Uma fera que tomou o cemitério e não se afasta das covas. Rápido e agressivo, atravessa seus golpes como sombra, salta de longe e emenda uma garra na outra.", "Esquiva Sombria", "Esquiva rápida que atravessa golpes, no chão e no ar. Ataque logo depois dela para causar mais dano."],
+  ["bertrand", "Bertrand", "O Faroleiro que Ficou", "Ponte da Torre-Farol", "#ffc26b", "O faroleiro da cidade morreu na ponte com a chave da torre no cinto e continua de vigia, possuído por um rei morto. Ataca com a vara de gancho, óleo em chamas e a luz do farol.", "A chave da torre", "Abre a Torre-Farol, de onde se desce para Sancta Velária."],
+  ["malvoris", "Rei Malvóris", "O Rei que não Aceitou a Morte", "Basílica do Coração Velado", "#ff9a58", "Morreu na sela defendendo Vera Cruz, há trezentos anos, e a Lua Rubra fundiu o rei ao cavalo. Alterna espada, escudo e investidas, e chega a arrancar as próprias costelas para arremessar.", "Pulo Duplo", "Um segundo salto no ar para alcançar passagens altas."],
+  ["guardiao", "Guardião de Brenhal", "O Portão que Respira", "Portões de Brenhal", "#7bf0ae", "O porteiro do rei cumpre há trezentos anos a ordem de manter o portão fechado. Anda devagar e bate pesado: racha o chão, invoca mortos e faz chover almas sobre a arena.", "Queda do Guardião", "Um golpe em queda que quebra pisos rachados e atinge todos os inimigos em volta."],
+  ["estrige", "A Estrige", "A Viúva das Brasas", "Copa da Floresta da Cinza", "#ffcf8f", "Coruja gigante que aprendeu a beber sangue quando a caça sumiu da floresta. No meio da luta ela apaga a lua, e você precisa achar os olhos verdadeiros no escuro para saber de onde vem o ataque.", "Asas de Pano", "Plane por longas distâncias e suba nas correntes de ar quente."],
+  ["mae_do_poco", "A Mãe do Poço", "A Primeira que Chorou", "Vila de Cinzalta", "#a5d3ff", "O espírito de uma mulher que morreu no poço da vila, muitos invernos atrás. O grito dela apaga as velas da sala: reacenda todas com a espada para deixá-la vulnerável.", "Fôlego dos Afogados", "Permite andar, lutar e explorar debaixo d'água."],
+  ["gaioleiro", "O Gaioleiro", "O que Nunca Pergunta o Nome", "Viaduto das Gaiolas", "#ffc784", "O carcereiro de Morvath usa uma gaiola de espinhos como arma e leva outra, cheia de presos, nas costas. Passe para trás dele e quebre a tranca: os presos seguram a corrente e ele fica parado.", "A Corrente", "Balance em argolas, vigas e ganchos e puxe alavancas a distância."],
+  ["capitao", "Capitão da Vigília", "O que Ficou de Guarda", "Ossuário da Vigília", "#c9dcff", "Morreu no posto há dez invernos e ainda guarda o ossuário. O escudo dele segura quase todo golpe de frente: quebre a guarda com um ataque carregado ou acerte pelas costas.", "Investida do Vigia", "Avance de escudo erguido, quebre a guarda dos inimigos e derrube paredes ocas."],
+  ["balseiro", "O Balseiro", "O que Ninguém Veio Buscar", "Rio de Brasas", "#8ceed8", "O barqueiro que levava os mortos pelo rio virou um colosso de pedra e brasa. Suba pelo remo dele para acertar o rosto e cuidado com a barca, que atravessa a arena de uma margem à outra.", "Passo do Balseiro", "Corra sobre a brasa por alguns instantes antes de afundar."],
+  ["fundidor", "O Fundidor", "O que Perdeu o Rosto", "Rio de Brasas", "#ffb35c", "Fundia os sinos da região até ser obrigado a derreter os elmos dos soldados mortos. Hoje veste o rosto deles e transforma os próprios braços em lâminas de lava.", "Lâmina de Brasa", "O golpe carregado incendeia a espada, que passa a queimar raízes, teias e espinhos."],
+  ["vaelkhor", "Vaelkhor", "O Wendigo da Pira", "Clareira da Pira Negra", "#a9e58a", "O espírito que protegia a floresta enlouqueceu de dor com um machado cravado nas costas. Começa a luta com garras e investidas, depois faz chover galhos em chamas e rasga o chão com raízes.", "A Seiva", "Recupera vida fora de combate e faz raízes mortas crescerem para abrir passagem."],
+  ["carrasco", "O Carrasco", "O que Cumpriu Todas", "Subida à Capela", "#d3bcff", "Cravou o machado no espírito da floresta por ordem de Morvath e nunca mais teve paz. Luta com gancho e corda, sobe até o alto do pátio e desaba em cima de você.", "Misericórdia", "Inimigos quase mortos se rendem. Finalize-os com um golpe para recuperar vida."],
+  ["morvath", "Morvath", "O Prelado das Cinzas", "Capela de Santa Cinza", "#ffdf9e", "O prelado que traiu a própria ordem e mandou queimar a floresta. Ataca com um turíbulo preso à corrente e, depois de beber do cálice, ganha asas de cinza e passa a lutar do alto.", "Corpo de Cinza", "Vire cinza por um instante para atravessar grades."],
 ];
 const trilho = $("#trilho"), palco = $("#palco"), retrato = $("#retrato");
 let vez = 0;
@@ -49,15 +49,15 @@ trilho.addEventListener("keydown", (e) => {
 
 /* ---- as almas na luta ---- */
 [
-  ["mae_do_poco", "Grito do Poço", "A Mãe do Poço", "O grito vira onda: arrasta todos e apaga o fogo.", "#a5d3ff"],
-  ["carrasco", "Corda do Carrasco", "O Carrasco", "As cordas içam os inimigos e os deixam lá em cima, para você bater.", "#ff6d72"],
-  ["estrige", "Penas em Brasa", "A Estrige", "Abre as asas no ar e faz chover penas acesas.", "#dc9cff"],
-  ["fundidor", "Bronze Derretido", "O Fundidor", "A espada vira metal vivo. Quem ela mata vira estátua.", "#ffa04a"],
-  ["balseiro", "Última Travessia", "O Balseiro", "A barca dos mortos passa por cima de todos, com você a bordo.", "#5cf0cf"],
-  ["capitao", "Carga da Vigília", "O Capitão", "Cinco soldados de luz avançam com você. Nada fica de pé.", "#ffeab4"],
-  ["vaelkhor", "Galhada da Mata", "Vaelkhor", "A mata prende todos no alto, e a vida deles vem para você.", "#a4f57d"],
-  ["morvath", "Passo de Cinza", "Morvath", "Você vira cinza, atravessa todos, e eles explodem atrás de você.", "#ffb877"],
-  ["gaioleiro", "Gancho do Carcereiro", "O Gaioleiro", "Fisga: o leve vem até você, ao pesado você voa.", "#ffb14f"],
+  ["mae_do_poco", "Grito do Poço", "A Mãe do Poço", "Uma onda arrasta os inimigos e apaga o fogo no caminho.", "#a5d3ff"],
+  ["carrasco", "Corda do Carrasco", "O Carrasco", "Cordas puxam os inimigos para o alto e os deixam expostos aos seus golpes.", "#ff6d72"],
+  ["estrige", "Penas em Brasa", "A Estrige", "Antonius abre as asas no ar e dispara uma chuva de penas em chamas.", "#dc9cff"],
+  ["fundidor", "Bronze Derretido", "O Fundidor", "Cobre a espada de metal derretido. Os inimigos mortos por ela viram estátuas de bronze.", "#ffa04a"],
+  ["balseiro", "Última Travessia", "O Balseiro", "Antonius sobe na barca dos mortos e atropela quem estiver na frente.", "#5cf0cf"],
+  ["capitao", "Carga da Vigília", "O Capitão", "Cinco soldados espectrais avançam ao seu lado e derrubam a linha inimiga.", "#ffeab4"],
+  ["vaelkhor", "Galhada da Mata", "Vaelkhor", "Galhos prendem os inimigos no ar e passam a vida deles para você.", "#a4f57d"],
+  ["morvath", "Passo de Cinza", "Morvath", "Antonius vira cinza e atravessa os inimigos, que explodem logo depois.", "#ffb877"],
+  ["gaioleiro", "Gancho do Carcereiro", "O Gaioleiro", "Puxa inimigos leves até você e leva você até os mais pesados.", "#ffb14f"],
 ].forEach(([id, golpe, de, faz, cor]) => {
   const f = el("figure", {}, el("img", { src: `img/poder-${id}.webp`, alt: `${golpe}, o golpe da alma de ${de}`, loading: "lazy", width: 1280, height: 520 }),
     el("figcaption", {}, el("b", { textContent: golpe }), faz + " ", el("small", { textContent: `Alma: ${de}.` })));
@@ -83,7 +83,7 @@ fetch("https://api.github.com/repos/Ald3b4r4n/mistress-of-blood-demo/releases/la
   const a = d && d.assets && d.assets.find((x) => /\.apk$/.test(x.name));
   if (!a) return;
   $("#apk").href = a.browser_download_url;
-  $("#tam").textContent = `Versão ${String(d.tag_name).replace(/^v/, "")}, ${Math.round(a.size / 1048576)} MB. Android 7 ou mais novo, de 64 bits. No toque ou no controle.`;
+  $("#tam").textContent = `Versão ${String(d.tag_name).replace(/^v/, "")}, ${Math.round(a.size / 1048576)} MB. Android 7 ou superior, 64 bits. Compatível com tela de toque e controle.`;
 }).catch(() => {});
 
 /* ---- chuva e fagulhas do topo ---- */

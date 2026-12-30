@@ -4,8 +4,8 @@
 
 <h1 align="center">Mistress of Blood</h1>
 
-<p align="center"><b>Trezentos anos ela esperou por esta noite.</b><br>
-Jogo gótico de ação e exploração em 2.5D. Demonstração grátis para Android.</p>
+<p align="center"><b>Metroidvania gótico com combate exigente, da Antônio Rafael Games.</b><br>
+Demonstração grátis para Android.</p>
 
 <p align="center">
   <a href="https://github.com/Ald3b4r4n/mistress-of-blood-demo/releases/latest"><b>Baixar para Android</b></a>
@@ -17,63 +17,71 @@ Jogo gótico de ação e exploração em 2.5D. Demonstração grátis para Andro
 
 ---
 
-Um dia por ano, Antonius Ravel deixa Vera Cruz e sobe a serra com a filha. Quem vendeu a vila conhecia o costume. Na volta, a lua nasce vermelha, o portão foi aberto por dentro, e uma sombra de asas leva a menina dos braços dele.
+Mistress of Blood é um jogo de ação e exploração em 2.5D. Você joga como Antonius Ravel, um caçador de monstros que deixou o ofício para criar a filha em paz. Na noite da Lua Rubra, a vila de Vera Cruz é traída e atacada, e um demônio alado leva a menina para a floresta de Brenhal. Antonius pega a espada e vai atrás dela.
 
-Na lama fica o desenho de um pássaro. Ele guarda junto da cruz do peito e pega a espada.
+**O que o jogo oferece**
+
+- **13 chefes**, cada um com golpes, voz e história próprios
+- **Nove golpes especiais**, tirados das almas dos chefes que você derrota
+- **Mundo interligado**, com atalhos, passagens secretas e portas que só abrem com a habilidade certa
+- **Combate exigente**, com esquiva, escudo e contra-ataque na hora certa
+- **Equipamento para encontrar e comprar**: espadas, elmos, capas, anéis e a banca do mercador Theobald
 
 <p align="center">
   <a href="https://ald3b4r4n.github.io/mistress-of-blood-demo/#trailer"><img src="docs/img/leia-trailer.webp" alt="Cenas do trailer" width="90%"></a><br>
-  <sub>Toque para ver o trailer inteiro, com som.</sub>
+  <sub>Toque para assistir ao trailer completo, com som.</sub>
 </p>
 
-## Treze chefes. Cada um já foi alguém.
+## 13 chefes para enfrentar
 
 <img src="docs/img/leia-chefes.webp" alt="Vaelkhor, o Fundidor, a Estrige, o Balseiro, o Lobisomem da Lua Rubra e o Rei Malvóris" width="100%">
 
-Um cervo que guardava a mata. Um barqueiro que levou todos sem cobrar. Um fundidor que guardou o rosto de cada homem até não achar mais o seu. Cada chefe tem nome, voz, história e um jeito próprio de lutar.
+Entre eles estão o Gaioleiro, que usa uma gaiola de espinhos como arma, o Balseiro, um colosso de pedra e brasa, e Vaelkhor, o espírito da floresta que enlouqueceu com um machado cravado nas costas. Cada luta tem golpes e fases próprias e pede uma estratégia diferente.
 
-## Quem cai passa a lutar por você
+## Lute com o poder dos chefes
 
 <img src="docs/img/leia-almas.webp" alt="Seis poderes das almas em ação" width="100%">
 
-Quando um chefe morre, Antonius arranca a alma dele. Ela abre caminhos que estavam fechados e, na luta, volta inteira por um instante.
+Antonius toma a alma dos chefes que derrota, e cada uma dá uma habilidade para explorar o mapa. Nove delas também viram golpes especiais, e você escolhe quatro para levar a cada luta.
 
-| Alma | Golpe | O que faz |
+| Golpe | Alma | Efeito |
 |---|---|---|
-| A Mãe do Poço | Grito do Poço | O grito vira onda: arrasta todos e apaga o fogo |
-| O Carrasco | Corda do Carrasco | Iça os inimigos e os deixa lá em cima |
-| A Estrige | Penas em Brasa | Abre as asas e faz chover penas acesas |
-| O Fundidor | Bronze Derretido | A espada vira metal vivo; quem ela mata vira estátua |
-| O Balseiro | Última Travessia | A barca dos mortos passa por cima de todos |
-| O Capitão | Carga da Vigília | Cinco soldados de luz avançam com você |
-| Vaelkhor | Galhada da Mata | A mata prende todos, e a vida deles vem para você |
-| Morvath | Passo de Cinza | Você atravessa todos, e eles explodem atrás |
-| O Gaioleiro | Gancho do Carcereiro | Fisga o leve; ao pesado, você voa |
+| Grito do Poço | A Mãe do Poço | Uma onda arrasta os inimigos e apaga o fogo |
+| Corda do Carrasco | O Carrasco | Cordas puxam os inimigos para o alto e os deixam expostos |
+| Penas em Brasa | A Estrige | Uma chuva de penas em chamas cai sobre a área |
+| Bronze Derretido | O Fundidor | Cobre a espada de metal; inimigos mortos viram estátuas |
+| Última Travessia | O Balseiro | A barca dos mortos atropela quem estiver na frente |
+| Carga da Vigília | O Capitão da Vigília | Cinco soldados espectrais avançam ao seu lado |
+| Galhada da Mata | Vaelkhor | Prende os inimigos no ar e passa a vida deles para você |
+| Passo de Cinza | Morvath | Você atravessa os inimigos, que explodem logo depois |
+| Gancho do Carcereiro | O Gaioleiro | Puxa os inimigos leves e leva você até os pesados |
 
-[Ver os nove poderes em vídeo](https://ald3b4r4n.github.io/mistress-of-blood-demo/video/poderes.mp4)
+[Assistir aos nove golpes em vídeo](https://ald3b4r4n.github.io/mistress-of-blood-demo/video/poderes.mp4)
 
-## Uma terra para se perder
+## Explore um mundo interligado
+
+A vila de Vera Cruz, a cidade alta de Sancta Velária e a floresta de Brenhal são ligadas por atalhos e passagens secretas. Volte com uma habilidade nova para descobrir o que ficou para trás.
 
 <img src="docs/img/leia-lugares.webp" alt="Rio de Brasas, Avenida das Raízes, Ossuário da Vigília, Pouso da Pira, Subida à Capela e Capela de Santa Cinza" width="100%">
 
-## Lutas em vídeo
+## Lutas contra chefes em vídeo
 
 [Vaelkhor](https://ald3b4r4n.github.io/mistress-of-blood-demo/video/luta-vaelkhor.mp4) · [O Balseiro](https://ald3b4r4n.github.io/mistress-of-blood-demo/video/luta-balseiro.mp4) · [O Fundidor](https://ald3b4r4n.github.io/mistress-of-blood-demo/video/luta-fundidor.mp4) · [O Carrasco](https://ald3b4r4n.github.io/mistress-of-blood-demo/video/luta-carrasco.mp4) · [Morvath](https://ald3b4r4n.github.io/mistress-of-blood-demo/video/luta-morvath.mp4)
 
 ## Como instalar
 
 1. No celular, abra a [versão mais nova](https://github.com/Ald3b4r4n/mistress-of-blood-demo/releases/latest) e baixe o arquivo `.apk`.
-2. Abra o arquivo. O Android pergunta se você permite instalar por fora da loja: permita.
-3. Deite o celular e jogue, no toque ou no controle. Quando sair versão nova, o jogo avisa.
+2. Abra o arquivo e autorize a instalação quando o Android pedir.
+3. Deite o celular e jogue, com a tela de toque ou com um controle. Quando houver uma versão nova, o próprio jogo avisa.
 
-Precisa de Android 7 ou mais novo, de 64 bits. Para conferir o arquivo, compare com o `.sha256` que vem ao lado dele.
+Requer Android 7 ou superior, 64 bits. Para verificar o download, compare o arquivo com o `.sha256` publicado na mesma página.
 
 ## Sobre esta demonstração
 
-São as duas primeiras fases, de graça, para sentir o gosto. O jogo completo vem para a Steam e a Google Play. Aqui ficam só a demonstração e a página dela; o código do jogo não é aberto.
+A demonstração traz as duas primeiras fases completas, sem anúncios e sem compras dentro do jogo. A versão final será lançada na Steam e na Google Play. Este repositório reúne apenas a demonstração e a página do jogo; o código-fonte é fechado.
 
 <p align="center">
   <img src="docs/img/selo.webp" alt="Antonio Rafael Games" width="240"><br>
-  Dirigido e desenvolvido por <a href="https://antoniorafael.com.br">Antônio Rafael</a>, da Antônio Rafael Games.<br>
+  Direção e desenvolvimento: <a href="https://antoniorafael.com.br">Antônio Rafael</a>.<br>
   <sub>© 2026 Antônio Rafael. Todos os direitos reservados. O jogo, os nomes, as imagens, os vídeos e os sons não podem ser copiados nem redistribuídos sem autorização.</sub>
 </p>
