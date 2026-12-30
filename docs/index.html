@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mistress of Blood: jogo gótico de ação para Android e PC</title>
+<meta name="description" content="Levaram a filha de Antonius Ravel na noite em que a lua nasceu vermelha. Jogo gótico de ação e exploração em 2.5D. Baixe a demonstração grátis para Android.">
+<meta name="theme-color" content="#07060b">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Mistress of Blood">
+<meta property="og:description" content="Trezentos anos ela esperou por esta noite. Demonstração grátis para Android.">
+<meta property="og:url" content="https://ald3b4r4n.github.io/mistress-of-blood-demo/">
+<meta property="og:image" content="https://ald3b4r4n.github.io/mistress-of-blood-demo/img/capa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ald3b4r4n.github.io/mistress-of-blood-demo/">
+<link rel="icon" href="img/icone.png" type="image/png">
+<link rel="preload" href="fontes/pagella-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="pula" href="#trailer">Ir para o trailer</a>
+
+<header class="barra">
+  <a class="marca" href="#topo">Mistress of Blood</a>
+  <nav aria-label="Seções">
+    <a href="#historia">História</a>
+    <a href="#chefes">Chefes</a>
+    <a href="#almas">Almas</a>
+    <a href="#lutas">Lutas</a>
+    <a href="#criador">Criador</a>
+  </nav>
+  <a class="botao miudo" href="#baixar">Baixar grátis</a>
+</header>
+
+<main>
+<section class="topo" id="topo">
+  <img class="fundo" src="img/topo.webp" width="1672" height="941" alt="" fetchpriority="high">
+  <img class="heroi" src="img/antonius-de-pe.webp" width="750" height="688" alt="Antonius Ravel, de armadura e capa, com a espada na mão">
+  <canvas id="chuva" aria-hidden="true"></canvas>
+  <div class="frente">
+    <h1><img src="img/logo.webp" width="900" height="591" alt="Mistress of Blood"></h1>
+    <p class="frase">Trezentos anos ela esperou por esta noite.</p>
+    <p class="sub">Levaram a filha de Antonius Ravel. Ele vai buscar, e o caminho passa por treze chefes.</p>
+    <div class="acoes">
+      <a class="botao" href="#baixar">Baixar a demonstração</a>
+      <a class="botao oco" href="#trailer">Ver o trailer</a>
+    </div>
+    <p class="lojas">Grátis para Android. O jogo completo vem para a Steam e a Google Play.</p>
+  </div>
+</section>
+
+<section class="faixa trailer" id="trailer">
+  <div class="meio">
+    <h2>Um minuto dentro da noite</h2>
+    <video controls playsinline preload="none" poster="img/trailer.webp" width="1920" height="1080">
+      <source src="video/trailer.mp4" type="video/mp4">
+    </video>
+    <p class="nota">Tudo o que aparece foi gravado no jogo.</p>
+  </div>
+</section>
+
+<section class="faixa historia" id="historia">
+  <div class="meio">
+    <h2>A noite em que o caçador não estava</h2>
+    <div class="quadros">
+      <figure>
+        <img src="img/historia-1.webp" width="1040" height="780" loading="lazy" alt="Antonius e a filha a cavalo, num caminho de serra">
+        <figcaption>Um dia por ano, Antonius deixa Vera Cruz e sobe a serra com a filha, para visitar o túmulo da esposa. Quem vendeu a vila conhecia o costume.</figcaption>
+      </figure>
+      <figure>
+        <img src="img/historia-2.webp" width="1040" height="780" loading="lazy" alt="Duas mãos se soltam sob um céu vermelho de chuva">
+        <figcaption>Na volta, a lua nasce vermelha. O portão foi aberto por dentro. Uma sombra de asas cobre os dois, e as mãos se soltam.</figcaption>
+      </figure>
+      <figure>
+        <img src="img/historia-3.webp" width="1040" height="780" loading="lazy" alt="Antonius de joelhos na lama, segurando o desenho de um pássaro">
+        <figcaption>Na lama fica um papel: o desenho de um pássaro. Ele guarda junto da cruz do peito e pega a espada. É aqui que você entra.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="chefes" id="chefes" aria-labelledby="t-chefes">
+  <div class="palco" id="palco">
+    <img id="retrato" src="img/chefe-vaelkhor.webp" width="1200" height="800" alt="Vaelkhor">
+    <div class="ficha" aria-live="polite">
+      <h2 id="t-chefes">Treze chefes. Cada um já foi alguém.</h2>
+      <p class="nome" id="c-nome">Vaelkhor</p>
+      <p class="titulo" id="c-titulo">O Wendigo da Pira</p>
+      <p class="conto" id="c-conto">Era o cervo que guardava Brenhal. Há dez invernos cravaram um machado nas costas dele. Nesta noite acenderam o fogo em volta.</p>
+      <p class="onde"><span id="c-onde">Clareira da Pira Negra</span></p>
+      <p class="dom" id="c-dom"><b>A Seiva</b> Raiz morta cresce de novo e vira caminho.</p>
+    </div>
+  </div>
+  <div class="trilho" id="trilho" role="group" aria-label="Escolha o chefe"></div>
+</section>
+
+<section class="faixa almas" id="almas">
+  <div class="meio">
+    <h2>Quem cai passa a lutar por você</h2>
+    <p class="intro">Quando um chefe morre, Antonius arranca a alma dele. Ela abre caminhos que estavam fechados e, na luta, volta inteira por um instante, do tamanho que tinha.</p>
+  </div>
+  <div class="fita" id="fita" tabindex="0" aria-label="Os nove poderes das almas"></div>
+  <div class="meio filme">
+    <video controls playsinline preload="none" poster="img/poderes.webp" width="1280" height="720" aria-label="Os nove poderes das almas em ação">
+      <source src="video/poderes.mp4" type="video/mp4">
+    </video>
+    <p class="nota">Os nove em ação, um depois do outro. Tudo gravado no jogo.</p>
+  </div>
+</section>
+
+<section class="faixa lutas" id="lutas">
+  <div class="meio">
+    <h2>Cinco lutas para ver antes de jogar</h2>
+    <div class="telas" id="telas"></div>
+  </div>
+</section>
+
+<section class="lugares" id="lugares" aria-labelledby="t-lugares">
+  <div class="meio"><h2 id="t-lugares">Uma terra para se perder</h2>
+  <p class="intro">Vilas, criptas, viadutos e um rio de fogo, todos ligados. O caminho que você viu fechado abre mais tarde, com o poder certo.</p></div>
+  <div class="mosaico" id="mosaico"></div>
+</section>
+
+<section class="faixa jogo" id="jogo">
+  <div class="meio dois">
+    <div>
+      <h2>Difícil de propósito</h2>
+      <p>Cada chefe avisa o golpe antes de bater. Você aprende, cai, volta e aprende mais um pouco. Quando ele tomba, foi você.</p>
+      <p>Três espadas, o Chakram que volta para a sua mão, o corvo, o escudo no instante certo e nove almas para combinar do seu jeito.</p>
+    </div>
+    <dl>
+      <div><dt>13</dt><dd>chefes, cada um com nome, voz e jeito de lutar</dd></div>
+      <div><dt>9</dt><dd>almas que viram golpe na sua mão</dd></div>
+      <div><dt>2</dt><dd>fases inteiras na demonstração</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="faixa criador" id="criador">
+  <div class="meio">
+    <div class="pessoa">
+      <img src="img/antonio-rafael.webp" width="900" height="900" loading="lazy" alt="Retrato de Antônio Rafael">
+      <div>
+        <h2>Quem está por trás</h2>
+        <p class="maior">Antônio Rafael é engenheiro de software, policial militar, casado e pai. Fundou a A&amp;R Software Development, onde faz aplicativos para Android e programas para computador. E tem uma paixão que não larga: jogos.</p>
+        <p>Mistress of Blood é um projeto independente. Ele dirige, desenvolve e joga cada área até ela passar no próprio crivo. O que não convence é refeito: a floresta da segunda fase inteira foi jogada fora e recriada do zero.</p>
+        <p class="ligas"><a href="https://antoniorafael.com.br">antoniorafael.com.br</a> <a href="https://github.com/Ald3b4r4n">GitHub</a> <a href="https://www.linkedin.com/in/antonio-rafael-souza-cruz-de-noronha-249539111/">LinkedIn</a></p>
+      </div>
+    </div>
+    <h3>A caminhada até aqui</h3>
+    <ol class="passos">
+      <li><h4>Trazer os clássicos de volta</h4><p>ThunderMan roda o Rayman do Sega Saturn no Windows e no Android. Nephalem faz o mesmo por Diablo e Hellfire. Age of Nostalgia, por Age of Empires II.</p></li>
+      <li><h4>Fazer os primeiros</h4><p>Vespera: Eclipse Carmesim, um roguelite gótico que se joga direto <a href="https://ald3b4r4n.github.io/crimson-vesper/">no navegador</a>, no celular ou no PC.</p></li>
+      <li><h4>Contar a própria história</h4><p>Mistress of Blood nasce como o maior projeto da Antônio Rafael Games, a divisão de jogos da empresa, feito na Godot 4 para Windows e Android.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="baixar" id="baixar">
+  <img class="fundo" src="img/lugar-rio.webp" width="1280" height="548" loading="lazy" alt="">
+  <div class="meio">
+    <h2>Jogue o começo da jornada</h2>
+    <p class="intro">A demonstração traz as duas primeiras fases, do portão de Vera Cruz ao altar de Morvath. É de graça.</p>
+    <p><a class="botao grande" id="apk" href="https://github.com/Ald3b4r4n/mistress-of-blood-demo/releases/latest">Baixar para Android</a></p>
+    <p class="nota" id="tam">Android 7 ou mais novo, de 64 bits. No toque ou no controle.</p>
+    <ol class="como">
+      <li>Abra esta página no celular e toque em <b>Baixar para Android</b>.</li>
+      <li>Abra o arquivo baixado. O Android pergunta se você permite instalar por fora da loja: permita.</li>
+      <li>Deite o celular e jogue. Quando sair versão nova, o jogo avisa e se atualiza com um toque.</li>
+    </ol>
+    <p class="lojas">Jogo completo em breve na Steam e na Google Play.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img src="img/selo.webp" width="640" height="444" loading="lazy" alt="Antonio Rafael Games">
+  <p>Mistress of Blood, uma produção independente da Antônio Rafael Games.</p>
+  <p>© 2026 Antônio Rafael. Todos os direitos reservados. Feito no Brasil.</p>
+  <p class="miudo-p">Letra: TeX Gyre Pagella, da GUST e-foundry, sob a <a href="fontes/LICENCA-GUST.txt">GUST Font License</a>.</p>
+</footer>
+<script src="pagina.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+TeX Gyre Pagella (regular e bold), convertida para WOFF2 com os sinais usados nesta pagina.
+Autores: B. Jackowski e J. M. Nowacki, em nome dos grupos de usuarios de TeX (GUST e-foundry).
+Licenca: GUST Font License, equivalente legal da LaTeX Project Public License (LPPL) 1.3c ou posterior.
+Original e texto da licenca: https://www.gust.org.pl/projects/e-foundry/tex-gyre  |  https://www.latex-project.org/lppl/
